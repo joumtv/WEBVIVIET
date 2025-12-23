@@ -1,0 +1,46 @@
+.site-footer {
+  background-color:rgb(0, 0, 0) !important; /* nền đỏ */
+  padding: 3rem 0 2rem 0;
+  color: #fff; /* mặc định chữ trắng */
+  font-size: 0.95rem;
+}
+
+.site-footer h5 {
+  color: #ffffff !important;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.site-footer p,
+.site-footer a {
+  color: #f0eaea;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+  transition: color 0.3s ease;
+}
+
+.site-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.site-footer ul {
+  padding-left: 0;
+}
+
+.site-footer ul li {
+  margin-bottom: 0.5rem;
+}
+
+.site-footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.site-footer .text-center {
+  font-size: 0.85rem;
+  color: #f0eaea;
+}

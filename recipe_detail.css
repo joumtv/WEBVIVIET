@@ -1,0 +1,305 @@
+@import url("https://fonts.googleapis.com/css2?family=Abyssinica+SIL&display=swap");
+
+body {
+    font-family: "Abyssinica SIL", serif;
+    margin: 0;
+    padding: 0;
+}
+
+.recipe-banner {
+    width: 100%;
+    max-width: 1015px;
+    margin: 10px auto 0;
+}
+
+.recipe-banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.recipe-content {
+    max-width: 1015px;
+    margin: 30px auto;
+    padding: 0 15px;
+    font-family: "Abyssinica+SIL", serif;
+    line-height: 1.6;
+}
+
+/* ====== Tiêu đề ====== */
+h1 {
+    color: #8b0b0b;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #8b0b0b;
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #8b0b0b;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+h4 {
+    color: #8b0b0b;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+/* ====== Mô tả ====== */
+.recipe-title {
+    color: #8b0b0b;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.recipe-description {
+    font-size: 18px;
+    text-align: justify;
+    color: #333;
+}
+
+/* ====== NGUYÊN LIỆU ====== */
+.ingredients-list {
+    padding: 20px;
+    border: 1px solid #f27c1f;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    background-color: #fffdf8;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    list-style: none;
+}
+
+.ingredient-item {
+    padding-left: 28px;
+    position: relative;
+    font-size: 17px;
+    color: #333;
+}
+
+.ingredient-item::before {
+    content: "✔";
+    color: #80b08b;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* ====== CÁC BƯỚC ====== */
+.steps-list {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.step-item {
+    margin-bottom: 20px;
+}
+
+.step-item ul {
+    padding-left: 20px;
+    list-style-type: disc;
+}
+
+.step-item ul li {
+    font-size: 17px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* ====== TIPS ====== */
+.tips-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tips-list li {
+    position: relative;
+    padding-left: 28px;
+    font-size: 17px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.tips-list li::before {
+    content: "✔";
+    color: #80b08b;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* ====== Ảnh minh họa ====== */
+.step-image img,
+.section-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin: 10px 0;
+    margin: 10px auto;
+    display: inline-block;
+}
+
+.img-caption {
+    font-size: 14px;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.step-image,
+.section-image {
+    text-align: center;
+}
+
+/* Style cho section bình luận */
+#comment-section {
+    margin-top: 40px;
+}
+
+.star-rating {
+    direction: rtl;
+    display: inline-block;
+}
+
+.star-rating input[type="radio"] {
+    display: none;
+}
+
+.star-rating label {
+    font-size: 2rem;
+    color: #ddd;
+    cursor: pointer;
+}
+
+.star-rating input[type="radio"]:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #ffd700;
+}
+
+/* Style cho danh sách bình luận */
+#comments-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 bình luận trên mỗi dòng */
+    gap: 20px;
+}
+
+.comment-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 100%;
+    min-height: 200px; /* Chiều cao tối thiểu để đảm bảo hình chữ nhật đứng */
+    display: flex;
+    flex-direction: column;
+}
+
+.comment-avatar {
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.comment-content {
+    flex-grow: 1;
+}
+
+.comment-content strong {
+    font-size: 16px;
+    color: #333;
+}
+
+.comment-content small {
+    font-size: 12px;
+    color: #666;
+}
+
+.comment-content p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+    overflow-wrap: break-word; /* Đảm bảo nội dung không tràn */
+}
+
+.comment-actions {
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.comment-menu {
+    padding: 5px;
+    min-width: 70px;
+}
+
+.comment-menu button {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.btn-toggle-menu {
+    background-color: #fff;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    font-size: 1rem;
+    line-height: 1;
+    border: 1px solid #ddd;
+}
+
+.btn-delete {
+    background-color: #fff;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-delete:hover {
+    background-color: #dcdcdc;
+}
+
+.comment-menu:hover {
+    background-color: #dcdcdc;
+    border-radius: 4px;
+}
+
+.btn-link:hover {
+    color: #8b0b0b;
+}

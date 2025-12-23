@@ -1,0 +1,367 @@
+/* body {
+    background: linear-gradient(to bottom, #fffbe7, #ffeedd);
+  } */
+/* css cho navbar */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+body {
+ margin: 0;
+ padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8b0b0b;
+  padding: 0px 20px !important;
+  width: 100%;
+  color: white;
+  box-shadow: 0 10px 90px rgba(0, 0, 0, 0.1); /* bóng nhẹ dưới navbar */
+  z-index: 999; /* đảm bảo nổi lên trên */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+
+.navbar-brand{
+    font-family: 'Amita', serif;  
+    font-size: 30px !important;
+}
+/* giản cách navbar */
+.navbar-nav .nav-item {
+    margin: 0 12px; 
+    font-size: 15px !important;
+}
+/* giản cách icon */
+.navbar-icons .icon-btn {
+    margin: 0 10px;
+    font-size: 20px;
+}
+/* hiệu ứng gạch chân */
+.navbar-nav .nav-link {
+    position: relative;
+    color: white !important;
+    text-decoration: none; /* bỏ gạch chân mặc định */
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #ffd700;
+    transition: width 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+/*  */
+.navbar-icons .icon-btn i {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.navbar-icons .icon-btn:hover i {
+    color: #ffd700; /* vàng */
+}
+
+/* banner */
+.hero-section {
+position: relative;
+background: url("assets/banner1.jpeg") no-repeat center center/cover;
+padding: 300px 0;
+
+}
+
+.hero-content {
+position: absolute; /* Giữ nội dung nằm trên hình */
+left: 10%; /* Đưa chữ vào gần mép trái */
+top: 50%; /* Căn giữa theo chiều dọc */
+transform: translateY(-50%); /* Giúp chữ luôn ở giữa */
+z-index: 2;
+text-align: left; /* Căn trái chữ */
+font-family: "Amita", serif; /* Font chữ nghệ thuật */
+font-size: 50px; /* Kích thước chữ */
+font-weight: bold;
+line-height: 1.8; /* Tăng khoảng cách giữa các dòng */
+color: white; /* Màu chữ trắng */
+text-shadow: 5px 2px 4px rgba(0, 0, 0, 0.6); /* Tạo hiệu ứng đổ bóng */
+}
+.hero-overlay {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0, 0, 0, 0.5);
+}
+
+.section-title {
+background-color: #000;
+color: white;
+padding: 10px;
+font-size: 18px;
+}
+
+.carousel-container {
+position: relative;
+width: 100%;
+max-height: 600px;
+overflow: hidden;
+}
+.carousel-image {
+width: 100%;
+height: 600px;
+object-fit: cover;
+}
+.hero-content {
+position: absolute;
+left: 10%;
+top: 50%;
+transform: translateY(-50%);
+z-index: 2;
+text-align: left;
+font-family: "Amita", serif;
+font-size: 50px;
+font-weight: bold;
+line-height: 1.8;
+color: white;
+text-shadow: 5px 2px 4px rgba(0, 0, 0, 0.6);
+}
+.hero-overlay {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0, 0, 0, 0.5);
+}
+
+
+  
+
+/* Công thức nổi bật */
+.feature-title {
+    font-size: 1.2rem; /* làm chữ nhỏ hơn một chút */
+    color: white;
+    background-color: black;
+    padding: 10px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* đổ bóng nhẹ */
+    transition: all 0.3s ease-in-out; /* hiệu ứng mượt */
+    text-align: center;
+    letter-spacing: 1px; /* giãn chữ nhẹ */
+    margin-bottom: 20px;
+}
+
+.feature-title:hover {
+    transform: scale(1.03); /* phóng to nhẹ */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4); /* bóng đậm hơn */
+}
+
+/* Ô món ăn */
+  
+  .card{
+    background-color: #f0e2c2;
+    padding: 3px;
+  }
+  .card:hover{
+    transform: scale(1.03) !important;
+    transition: all 0.8 s ease-in-out !important;
+  }
+  
+  .card {
+    position: relative;
+    overflow: hidden;
+}
+.card-img-top {
+    height: 200px; /* Đặt chiều cao cố định */
+    object-fit: cover; /* Cắt ảnh để vừa khớp */
+}
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg, rgba(255,255,255,0.2), rgba(255,255,255,0));
+    transform: skewX(-25deg);
+}
+.card:hover::before {
+    animation: shine 0.75s;
+}
+@keyframes shine {
+    100% {
+        left: 125%;
+    }
+}
+
+/*  */
+/* Tiêu đề "Tác giả" */
+.author-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #9b1c1c;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 30px;
+    margin-top: 50px; 
+  }
+  
+  .author-title::before,
+  .author-title::after {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: 2px;
+    background-color: black;
+    top: 50%;
+  }
+  
+  .author-title::before {
+    left: -300px;
+    width: 250px;
+  }
+  
+  .author-title::after {
+    right: -300px;
+    width: 250px;
+  }
+  
+  .goc-section {
+    margin-top: -50px; /* Giảm khoảng cách giữa GÓC VỊ VIỆT và TÁC GIẢ */
+    text-align: center; /* Căn giữa nội dung */
+    margin-bottom: 50px;
+  }
+  
+
+/* Thẻ chứa tác giả */
+.author-card {
+    text-align: center;
+    padding: 20px;
+    max-width: 300px; /* thêm dòng này */
+  }
+  
+  /* Ảnh tác giả với khung tròn */
+  .author-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border: 1px solid #ddd;
+  }
+  
+  .author-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* Tên tác giả */
+  .author-name {
+    font-weight: bold;
+    margin-top: 15px;
+  }
+  
+  /* Lời trích dẫn */
+  .author-desc {
+    font-style: italic;
+    color: #555;
+    font-size: 16px;
+    margin-top: 10px;
+  }
+  
+  .goc-section {
+    max-width: 1000px;       /* Giới hạn chiều rộng tối đa */
+    margin: -50px auto 50px; /* Canh giữa + tạo khoảng cách trên và dưới */
+    text-align: center;
+    padding: 0 15px;         /* Thêm padding nhỏ để không dính sát mép khi thu nhỏ màn hình */
+  }
+  
+  
+  .goc-title {
+    margin-bottom: 10px; /* Giảm khoảng cách dưới tiêu đề */
+  }
+
+  /* Tìm kiếm */
+  .search-section {
+    color: #8b0b0b;
+    text-align: center;
+    font-size: 1 rem;
+    font-weight: bold;
+    padding: 30px 0;
+    background-color: #f8f9fa;
+  }
+  .search-bar {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 8px 15px;
+    background: white;
+    position: relative;
+  }
+  .search-bar input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 10px 35px;
+    font-size: 16px;
+  }
+  
+  .search-bar button {
+    color: #fff;
+    border-radius: 20px;
+    padding: 8px 15px;
+    margin-left: 10px;
+    background-color: #8b0b0b;
+    opacity: 90%;
+    border: none;
+    font-weight: bold;
+  }
+
+  /* Footer */
+  .footer {
+    background-color: #000;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 20px;
+    position: relative;
+  }
+  
+  .footer a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  .back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color:  #8b0b0b;
+    color: #f8f9fa;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    font-size: 1.5rem;
+  }
+
+  .nav-item.dropdown:hover > .dropdown-menu {
+    display: block;
+  }

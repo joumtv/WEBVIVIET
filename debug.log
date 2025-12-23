@@ -1,0 +1,20 @@
+2025-05-01 08:23:54 - Action: edit
+2025-05-01 08:23:54 - POST data: Array
+(
+    [recipe_id] => 8
+    [name] => Trang
+    [comment] => 2
+    [rating] => 5
+    [id_cmt] => 61
+    [csrf_token] => c8c0b90882f68fc44667a068bd0ccc5bc7c5c90a40d5f90eeec8f0566a3dfa0f
+    [action] => edit
+)
+
+2025-05-14 20:32:38 - Action: delete
+2025-05-14 20:32:38 - POST data: Array
+(
+    [delete_id] => 54
+    [csrf_token] => 9b4a6afa975469e024a174705d290c094a74bbd9ada9b0bf8dee4c0b8d33dd8a
+    [action] => delete
+)
+

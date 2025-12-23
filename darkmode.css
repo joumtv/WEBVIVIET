@@ -1,0 +1,75 @@
+:root {
+    /* Biến màu cho Light Mode (mặc định) */
+    --body-bg-color: #fdf6f0; /* Màu nền mặc định của body */
+    --text-color: #333; /* Màu chữ mặc định */
+    --container-bg: rgba(255, 255, 255, 0.95); /* Màu nền của container */
+    --container-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Đổ bóng container */
+    --table-header-bg: #f2f2f2; /* Màu nền của header bảng */
+    --table-border: 1px solid #ddd; /* Viền bảng */
+    --button-bg: #8b0b0b; /* Màu nút */
+    --button-text: #fff; /* Màu chữ nút */
+    --modal-border: 2px solid #dc3545; /* Viền modal */
+    --modal-header-bg: #dc3545; /* Nền header modal */
+    --modal-header-text: #fff; /* Chữ header modal */
+}
+
+/* Dark Mode */
+body.dark-mode {
+    --body-bg-color: #1a1a1a;
+    --text-color: #e0e0e0;
+    --container-bg: rgba(40, 40, 40, 0.95);
+    --container-shadow: 0 4px 12px rgba(255,255,255,0.1);
+    --table-header-bg: #333;
+    --table-border: 1px solid #555;
+    --button-bg: #a61d1d;
+    --button-text: #fff;
+    --modal-border: 2px solid #ff5555;
+    --modal-header-bg: #ff5555;
+    --modal-header-text: #000;
+}
+
+/* Áp dụng biến */
+body {
+    background-color: var(--body-bg-color);
+    color: var(--text-color);
+}
+
+.form-container, .login-container, .content-wrapper {
+    background-color: var(--container-bg);
+    box-shadow: var(--container-shadow);
+}
+
+table th {
+    background-color: var(--table-header-bg);
+}
+
+table th, table td {
+    border: var(--table-border);
+}
+
+.btn-danger, button {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+}
+
+.modal-content.border-danger {
+    border: var(--modal-border);
+}
+
+.modal-header.bg-danger {
+    background-color: var(--modal-header-bg);
+    color: var(--modal-header-text);
+}
+
+/* Nút chuyển đổi Dark Mode */
+.dark-mode-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;
+}

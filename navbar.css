@@ -1,0 +1,181 @@
+/* Tổng thể navbar */
+@import url("https://fonts.googleapis.com/css2?family=Abyssinica+SIL&display=swap");
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8b0b0b;
+  padding: 0px 20px !important;
+  width: 100%;
+  color: white;
+}
+
+.navbar-brand {
+  font-family: "Amita", serif !important;
+  font-size: 30px !important;
+}
+
+.navbar-nav .nav-item {
+  margin: 0 12px;
+  font-size: 15px !important;
+}
+
+.navbar-icons .icon-btn {
+  margin: 0 10px;
+  font-size: 20px;
+}
+
+.navbar-icons .icon-btn i {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.navbar-icons .icon-btn:hover i {
+  color: #ffd700; /* vàng */
+}
+
+.icon-btn:hover {
+  color: #fdd835;
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: white !important;
+  text-decoration: none; /* bỏ gạch chân mặc định */
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: #ffd700;
+  transition: width 0.5s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Canh chỉnh cho từng item dropdown */
+.custom-dropdown {
+    position: relative;
+}
+
+/* Menu xổ xuống */
+.custom-dropdown .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #8b0b0b;
+    z-index: 9999;
+    border-radius: 4px;
+    padding: 0;
+    margin-top: 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    min-width: 200px;
+}
+
+/* Hiện dropdown khi hover */
+.custom-dropdown:hover > .dropdown-menu {
+    display: block;
+}
+
+/* Item trong dropdown */
+.dropdown-menu li {
+    list-style: none;
+}
+
+.dropdown-item {
+    color: #fff !important;
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+    /* white-space: nowrap; */
+}
+
+.dropdown-item:hover {
+    background-color: #8b0b0b;
+    color: #ffe600 !important;
+}
+
+
+/* Hiển thị dropdown khi hover */
+.icon-user:hover .user-dropdown {
+    display: block;
+}
+
+.icon-user {
+    position: relative;
+    cursor: pointer;
+}
+
+/* Làm đẹp biểu tượng navbar */
+.navbar-icons .icon-btn {
+    color: #fff;
+    font-size: 18px;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbar-icons .icon-btn:hover {
+    color: #ffc107; /* vàng cam khi hover */
+}
+
+/* Dropdown menu Bootstrap (tùy chỉnh màu sắc) */
+.dropdown-menu {
+    background-color: #600202 !important; /* nền vàng nhạt */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    min-width: 150px;
+    padding: 5px 0;
+}
+
+/* Mỗi item trong dropdown */
+.dropdown-item {
+    color: #ffffff !important; /* đỏ đất */
+    padding: 10px 15px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover item */
+.dropdown-item:hover {
+    background-color: #ffd591; /* vàng đậm hơn khi hover */
+    color: #8c2d19; /* đỏ nâu nổi bật hơn */
+}
+
+.custom-navbar {
+    width: 100%;
+    background-color: #333;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-nav .nav-link, .navbar-brand {
+    color: #fff;
+}
+
+.icon-btn {
+    color: #fff;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.custom-dropdown .dropdown-menu {
+    background-color: #fff;
+}
+
+.custom-dropdown .dropdown-item {
+    color: #333;
+}

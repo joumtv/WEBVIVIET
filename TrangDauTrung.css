@@ -1,0 +1,266 @@
+@import url("https://fonts.googleapis.com/css2?family=Abyssinica+SIL&display=swap");
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8b0b0b;
+  padding: 0px 20px !important;
+  width: 100%;
+  color: white;
+}
+
+.navbar-brand {
+  font-family: "Amita", serif !important;
+  font-size: 30px !important;
+}
+
+.navbar-nav .nav-item {
+  margin: 0 12px;
+  font-size: 15px !important;
+}
+
+.navbar-icons .icon-btn {
+  margin: 0 10px;
+  font-size: 20px;
+}
+
+.navbar-icons .icon-btn i {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.navbar-icons .icon-btn:hover i {
+  color: #ffd700; /* vàng */
+}
+
+.icon-btn:hover {
+  color: #fdd835;
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: white !important;
+  text-decoration: none; /* bỏ gạch chân mặc định */
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: #ffd700;
+  transition: width 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/*
+.navbar-nav .nav-link:hover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: white;
+}
+*/
+
+.banner-section {
+  position: relative;
+  padding: 20px 0px 0px 0px;
+  text-align: center;
+  color: #fff;
+}
+
+.banner-image {
+  width: 100%;
+  max-width: 1015px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.banner-title {
+  margin-top: 40px;
+  font-family: "Abyssinica SIL", serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #8b0b0b;
+}
+
+/* Đoạn mô tả */
+.banner-desc {
+  font-size: 25px;
+  max-width: 920px;
+  margin: 14px auto 28px;
+  line-height: 1.4;
+  color: #000;
+  font-family: "Abyssinica SIL", serif;
+}
+
+/* Đoạn thơ */
+.banner-poem p {
+  font-size: 25px;
+  max-width: 500px;
+  margin: 0 auto 40px;
+  line-height: 1.4;
+  color: #000;
+  font-family: "Abyssinica SIL", serif;
+}
+
+.row {
+  row-gap: 30px;
+}
+
+.col-md-6.d-flex.align-items-stretch {
+  display: flex;
+  align-items: stretch;
+}
+
+.food-item {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin-bottom: 30px;
+  transition: transform 0.3s;
+  position: relative;
+}
+
+.food-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 400px; /* hoặc 300px tuỳ ý */
+  object-fit: cover;
+  display: block;
+  margin: 0;
+}
+
+.food-box {
+  position: relative;
+  z-index: 2;
+  border: 2px solid rgba(139, 11, 11, 0.9);
+  border-radius: 10px;
+  background-color: rgba(139, 11, 11, 0.9);
+  padding: 10px;
+  margin-top: -30px;
+  margin-left: 70px;
+  margin-right: 70px;
+  text-align: center;
+  overflow: hidden;
+  transition: all 0.8s ease;
+}
+
+.food-box h3 {
+  position: relative;
+  background-color: transparent;
+  color: #fff;
+  margin: 0;
+  padding: 10px;
+  padding-bottom: 0;
+  margin-top: -10px;
+  font-size: 1.2rem;
+  text-align: center;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.food-box p {
+  position: relative;
+  background-color: #f8eeee;
+  border: 2px solid #f8eeee;
+  border-radius: 10px;
+  margin-top: -60px;
+  margin-left: 5px;
+  margin-right: 5px;
+  color: #000;
+  font-size: 1rem;
+  text-align: justify;
+  z-index: 2;
+  opacity: 0;
+  max-height: 0;
+  transition: all 0.6s ease;
+  overflow: hidden;
+  margin: 0;
+}
+
+.food-item:hover {
+  transform: scale(1.02);
+}
+
+.food-item:hover .food-box p {
+  opacity: 1;
+  max-height: 200px;
+  margin-top: -60px;
+}
+
+.food-item:hover .food-box h3 {
+  padding-bottom: 70px;
+}
+
+.pagination .page-item .page-link {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border: none;
+  margin: 0 20px;
+}
+
+.pagination .page-item .page-link:hover {
+  background-color: gold;
+  color: black;
+}
+
+.row .col-md-4 {
+  margin-bottom: 25px;
+}
+
+.footer {
+  background-color: #000;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 20px;
+  position: relative;
+}
+
+.footer a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #fdd835;
+  color: black;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  font-size: 1.5rem;
+}
